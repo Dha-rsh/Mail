@@ -1,0 +1,5 @@
+MailBackend/WEB-INF/classes
+MailBackend/WEB_INF/lib
+*.class
+*.jar
+frontend/node_modules
